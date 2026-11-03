@@ -40,6 +40,9 @@ public class NoteVo implements Serializable {
     @Schema(description = "分组ID")
     private Long groupId;
 
+    @Schema(description = "封面图片地址")
+    private String coverUrl;
+
     @Schema(description = "用户ID")
     private Long userId;
 

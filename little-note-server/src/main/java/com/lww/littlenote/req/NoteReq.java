@@ -19,4 +19,7 @@ public class NoteReq implements Serializable {
 
     @Schema(description = "分组ID")
     private Long groupId;
+
+    @Schema(description = "封面图片地址")
+    private String coverUrl;
 }

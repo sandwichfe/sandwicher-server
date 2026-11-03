@@ -33,4 +33,9 @@ public class Note extends BaseEntity implements Serializable {
 
     private Long userId;
 
+    /**
+     * 封面图片地址，对应表字段 cover_url。
+     */
+    private String coverUrl;
+
 }

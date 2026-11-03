@@ -20,6 +20,11 @@ public class NoteEsDocument {
 
     private Long userId;
 
+    /**
+     * 封面图片地址，仅用于搜索结果回显，不参与检索。
+     */
+    private String coverUrl;
+
     private String createTime;
 
     private String updateTime;

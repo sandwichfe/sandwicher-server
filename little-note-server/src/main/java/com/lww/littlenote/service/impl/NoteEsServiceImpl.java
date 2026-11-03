@@ -159,6 +159,7 @@ public class NoteEsServiceImpl implements NoteEsService {
         document.setContent(note.getContent());
         document.setGroupId(note.getGroupId());
         document.setUserId(note.getUserId());
+        document.setCoverUrl(note.getCoverUrl());
         document.setCreateTime(note.getCreateTime().format(DateTimeFormatter.ofPattern(PATTERN_DATE_TIME)));
         document.setUpdateTime(note.getUpdateTime().format(DateTimeFormatter.ofPattern(PATTERN_DATE_TIME)));
         return document;
@@ -172,6 +173,7 @@ public class NoteEsServiceImpl implements NoteEsService {
         noteVo.setSummary(NoteVo.summaryOf(document.getContent()));
         noteVo.setGroupId(document.getGroupId());
         noteVo.setUserId(document.getUserId());
+        noteVo.setCoverUrl(document.getCoverUrl());
         noteVo.setCreateTime(LocalDateTime.parse(document.getCreateTime(), DateTimeFormatter.ofPattern(PATTERN_DATE_TIME)));
         noteVo.setUpdateTime(LocalDateTime.parse(document.getUpdateTime(), DateTimeFormatter.ofPattern(PATTERN_DATE_TIME)));
         return noteVo;
