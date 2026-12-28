@@ -2,8 +2,6 @@ server:
   port: 8000
 #启动模式
 spring:
-  profiles:
-    active: dev
   # swagger 集成 高版本springboot   策略变化设置
   mvc:
     pathmatch:
